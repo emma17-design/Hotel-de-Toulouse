@@ -3,17 +3,17 @@
    ========================================================================== */
 
 :root {
-  --color-bg: #faf7f2;
-  --color-surface: #ffffff;
-  --color-text: #2b2622;
-  --color-muted: #6b625a;
-  --color-primary: #7a2e2a;      /* bordeaux */
-  --color-primary-dark: #5c211e;
-  --color-accent: #b8925a;       /* doré */
-  --color-border: #e6dfd5;
-  --color-footer: #2b2622;
+  --color-bg: #ffffff;
+  --color-surface: #cfbf9e;
+  --color-text: #263e34;
+  --color-muted: #263e34;
+  --color-primary: #263e34;      /* vert foncé */
+  --color-primary-dark: #263e34;
+  --color-accent: #cfbf9e;       /* beige */
+  --color-border: #cfbf9e;
+  --color-footer: #263e34;
   --radius: 10px;
-  --shadow: 0 6px 24px rgba(43, 38, 34, .08);
+  --shadow: 0 6px 24px rgba(38, 62, 52, .08);
   --container: 1160px;
   --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
@@ -67,11 +67,11 @@ main section { padding: 3.5rem 0; }
   z-index: 1000;
   padding: .6rem 1rem;
   background: var(--color-primary);
-  color: #fff;
+  color: #ffffff;
   border-radius: var(--radius);
   transition: top .2s;
 }
-.skip-link:focus { top: 1rem; color: #fff; }
+.skip-link:focus { top: 1rem; color: #ffffff; }
 
 /* --------------------------------------------------------------------------
    En-tête et navigation
@@ -106,7 +106,7 @@ main section { padding: 3.5rem 0; }
   font-weight: 400;
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-primary);
 }
 
 .site-nav ul { list-style: none; margin: 0; padding: 0; }
@@ -119,7 +119,7 @@ main section { padding: 3.5rem 0; }
   font-size: .95rem;
   border-radius: 6px;
 }
-.site-nav a:hover { color: var(--color-primary); background: var(--color-bg); }
+.site-nav a:hover { color: var(--color-primary); background: var(--color-accent); }
 
 .menu-parent { position: relative; }
 .menu-parent > a::after { content: " ▾"; font-size: .75em; }
@@ -150,11 +150,11 @@ main section { padding: 3.5rem 0; }
 .site-nav a.nav-cta {
   margin-left: .5rem;
   background: var(--color-primary);
-  color: #fff;
+  color: #ffffff;
   font-weight: 600;
   padding: .6rem 1.2rem;
 }
-.site-nav a.nav-cta:hover { background: var(--color-primary-dark); color: #fff; }
+.site-nav a.nav-cta:hover { background: var(--color-accent); color: var(--color-text); }
 
 .nav-toggle {
   display: none;
@@ -208,10 +208,10 @@ main section { padding: 3.5rem 0; }
   cursor: pointer;
   transition: background .2s, color .2s, border-color .2s;
 }
-.btn-primary { background: var(--color-primary); color: #fff; }
-.btn-primary:hover { background: var(--color-primary-dark); color: #fff; }
+.btn-primary { background: var(--color-primary); color: #ffffff; }
+.btn-primary:hover { background: var(--color-accent); color: var(--color-text); }
 .btn-secondary { border-color: var(--color-primary); color: var(--color-primary); background: transparent; }
-.btn-secondary:hover { background: var(--color-primary); color: #fff; }
+.btn-secondary:hover { background: var(--color-primary); color: #ffffff; }
 
 /* --------------------------------------------------------------------------
    Sections et grilles
@@ -224,13 +224,27 @@ main section { padding: 3.5rem 0; }
   gap: 3rem;
   align-items: center;
 }
+.address-block {
+  display: flex;
+  align-items: flex-start;
+  gap: .6rem;
+  margin: 1.25rem 0 1.5rem;
+  font-style: normal;
+}
+.address-block svg {
+  flex: 0 0 auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: .28rem;
+  color: var(--color-primary);
+}
 .hero-copy > p:first-child {
   margin-bottom: .75rem;
   font-size: .85rem;
   font-weight: 600;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-primary);
 }
 
 .media img {
@@ -265,7 +279,7 @@ main section { padding: 3.5rem 0; }
 .feature-icon {
   font-family: var(--font-serif);
   font-size: 1.8rem;
-  color: var(--color-accent);
+  color: var(--color-primary);
   margin-bottom: .5rem;
 }
 
@@ -311,7 +325,7 @@ table {
   font-size: .95rem;
 }
 th, td { padding: .8rem 1rem; text-align: left; border-bottom: 1px solid var(--color-border); }
-th { background: var(--color-primary); color: #fff; font-weight: 600; white-space: nowrap; }
+th { background: var(--color-primary); color: #ffffff; font-weight: 600; white-space: nowrap; }
 tbody tr:nth-child(even) { background: var(--color-bg); }
 
 /* Galerie */
@@ -386,14 +400,14 @@ input:focus, select:focus, textarea:focus { border-color: var(--color-primary); 
    -------------------------------------------------------------------------- */
 .site-footer {
   background: var(--color-footer);
-  color: #d9d2c9;
+  color: #cfbf9e;
   padding: 3.5rem 0 1.5rem;
   margin-top: 2rem;
   font-size: .95rem;
 }
-.site-footer h3 { color: #fff; font-size: 1.1rem; }
-.site-footer a { color: #d9d2c9; text-decoration: none; }
-.site-footer a:hover { color: #fff; text-decoration: underline; }
+.site-footer h3 { color: #ffffff; font-size: 1.1rem; }
+.site-footer a { color: #cfbf9e; text-decoration: none; }
+.site-footer a:hover { color: #ffffff; text-decoration: underline; }
 .site-footer ul.clean li { padding-left: 0; }
 .footer-grid {
   display: grid;
