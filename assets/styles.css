@@ -242,6 +242,17 @@ main section { padding: 3.5rem 0; }
   background: var(--color-border);
 }
 
+.seminar-hero-image {
+  margin-top: 2.5rem;
+}
+.seminar-hero-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
