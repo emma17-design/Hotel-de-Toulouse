@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emma17-design.github.io/Hotel-de-Toulouse/sitemap.xml
